@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hager Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#"><i class="fas fa-code me-2"></i>Hager Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home page</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">about me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#portfolio">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Communicate</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">Contact Us</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center min-vh-100">
+                <div class="col-lg-6">
+                    <div class="hero-content">
+                        <h1 class="display-4 fw-bold mb-4 animate_animated animate_fadeInUp">
+                        Hello, I am<span class="text-primary"> Hager Mohamed</span>
+                        </h1>
+                        <p class="lead mb-4 animate_animated animatefadeInUp animate_delay-1s">
+                            Professional web developer specializing in creating modern and responsive websites using the latest technologie
+                        </p>
+                        <div class="animate_animated animatefadeInUp animate_delay-2s">
+                            <a href="#contact" class="btn btn-primary btn-lg me-3 pulse-btn">
+                                <i class="fas fa-rocket me-2"></i>Start Project
+                            </a>
+                            <a href="#portfolio" class="btn btn-outline-light btn-lg">
+                                <i class="fas fa-eye me-2"></i>View My Work
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="hero-image animate_animated animatezoomIn animate_delay-1s">
+                        <div class="floating-card">
+                            <img src="data:image/jpeg;base64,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" alt="Developer" class="img-fluid rounded-circle shadow-lg">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section bg-dark text-white py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="stat-item">
+                        <h2 class="display-4 fw-bold text-primary" data-target="50">0</h2>
+                        <p class="h5">Completed Project</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="stat-item">
+                        <h2 class="display-4 fw-bold text-success" data-target="100">0</h2>
+                        <p class="h5">Hours</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="stat-item">
+                        <h2 class="display-4 fw-bold text-warning" data-target="25">0</h2>
+                        <p class="h5">Happy Clients</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 mb-4">
+                    <div class="stat-item">
+                        <h2 class="display-4 fw-bold text-info" data-target="5">0</h2>
+                        <p class="h5"> Years of Experience</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold mb-4">My Services</h2>
+                    <p class="lead text-muted"> I offer a wide range ofservices to meet your digital needs     </p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card hover-scale">
+                        <div class="card-icon bg-primary">
+                            <i class="fas fa-laptop-code fa-2x"></i>
+                        </div>
+                        <h4 class="card-title mt-3"> Web Development</h4>
+                        <p> Responsive and fast websites using HTML5, CSS3, JavaScript, and the latest technologies</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card hover-scale">
+                        <div class="card-icon bg-success">
+                            <i class="fas fa-mobile-alt fa-2x"></i>
+                        </div>
+                        <h4 class="card-title mt-3"> Mobile Apps</h4>
+                        <p>    Responsive mobile applications for smartphones using React Native وFlutter</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-card hover-scale">
+                        <div class="card-icon bg-warning">
+                            <i class="fas fa-paint-brush fa-2x"></i>
+                        </div>
+                        <h4 class="card-title mt-3">design UI/UX</h4>
+<p>Modern and attractive designs focused on an excellent user experience</p>                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio-section bg-light py-5">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold mb-4"> My Work</h2>
+<p class="lead text-muted">Projects I Have Developed</p>                
+            </div>
+            <div class="row g-4 portfolio-grid" id="portfolioGrid">
+                <!-- Portfolio items will be populated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold mb-4"> Contact Me </h2>
+                    <p class="lead text-muted">    "Ready to start your project? Get in touch with me." </p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-info mb-4">
+                        <div class="row text-center">
+                            <div class="col-md-4 mb-3">
+                                <div class="contact-item">
+                                    <i class="fas fa-envelope fa-2x text-primary mb-3"></i>
+                                    <h5> Email</h5>
+                                    <p>hager@example.com</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="contact-item">
+                                    <i class="fas fa-phone fa-2x text-success mb-3"></i>
+                                    <h5>phone</h5>
+                                    <p>+966 500 123456</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="contact-item">
+                                    <i class="fas fa-map-marker-alt fa-2x text-warning mb-3"></i>
+                                    <h5>website</h5>
+                                    <p>Riyadh ,Kingdom of Saudi Arabia</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <input type="text" class="form-control" placeholder="name" required>
+                            </div>
+                            <div class="col-md-6">
+                                <input type="email" class="form-control" placeholder=" my email" required>
+                            </div>
+                            <div class="col-12">
+                                <textarea class="form-control" rows="5" placeholder="message..." required></textarea>
+                            </div>
+                            <div class="col-12 text-center">
+                                <button type="submit" class="btn btn-primary btn-lg px-5">
+                                    <i class="fas fa-paper-plane me-2"></i> send message
+                                </button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5><i class="fas fa-code me-2"></i>hager Portfolio</h5>
+<p>Professional web developer delivering the best digital solutions for your business.</p>                    <div class="social-links">
+                        <a href="#" class="text-white me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-twitter fa-2x"></i></a>
+                        <a href="#" class="text-white me-3"><i class="fab fa-linkedin fa-2x"></i></a>
+                        <a href="#" class="text-white"><i class="fab fa-github fa-2x"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5> important links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#home" class="text-white text-decoration-none">home</a></li>
+                        <li><a href="#services" class="text-white text-decoration-none">services</a></li>
+                        <li><a href="#portfolio" class="text-white text-decoration-none">workes</a></li>
+                        <li><a href="about.html" class="text-white text-decoration-none">website </a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5>services</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="#" class="text-white text-decoration-none">website development </a></li>
+                        <li><a href="#" class="text-white text-decoration-none"> application phone</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">design UI/UX</a></li>
+                        <li><a href="#" class="text-white text-decoration-none">SEO</a></li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="text-center">
+                <p>&copy; 2024 Ahmed Portfolio. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.js"></script>
+    <script src="style.js"></script>
+</body>
+</html>

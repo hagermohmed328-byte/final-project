@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>  HAGER Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <!--  navbar  -->
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="fas fa-code me-2"></i>Hager Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html#home">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="about.html">WEBSITE </a></li>
+                    <li class="nav-item"><a class="nav-link" href="contact.html">COMMUNICATE</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- About Hero -->
+    <section class="about-hero py-5 bg-gradient-primary">
+        <div class="container">
+            <div class="row align-items-center min-vh-70">
+                <div class="col-lg-6">
+                    <div class="about-content">
+                        <h1 class="display-4 fw-bold mb-4 text-white">ABOUT WEBSITE</h1>
+                        <p class="lead text-white mb-4">موقع Portfolio احترافي مبني باستخدام أحدث التقنيات</p>
+                        <div class="tech-stack">
+                            <h5>الاشياء المستخدمة:</h5>
+                            <div class="tech-badges">
+                                <span class="badge bg-light text-dark me-2 mb-2">HTML5</span>
+                                <span class="badge bg-light text-dark me-2 mb-2">CSS3</span>
+                                <span class="badge bg-light text-dark me-2 mb-2">JavaScript</span>
+                                <span class="badge bg-light text-dark me-2 mb-2">Bootstrap 5</span>
+                                <span class="badge bg-light text-dark me-2 mb-2">Animate.css</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6">
+                    <div class="about-image">
+                        <img src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxMQEhUQEBIVFRUVFRUQFxUVEhIVFhUVFRUWFhUVFRcYHSggGBolGxUVITEhJikrLi4uFx8zODMsNygtMCsBCgoKDg0OFxAQGysgHR0tLS0tLS8tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLSstLS0tLS0tLS0tLS0tLS0tLf/AABEIAKYBMAMBIgACEQEDEQH/xAAcAAABBQEBAQAAAAAAAAAAAAAAAQIDBAUGBwj/xABDEAACAQIEAggDBQYDBwUAAAABAgADEQQSITEFQQYTIjJRYXGBQpGhByOxwdEUFTNSgpJDYnIWJDSy0uHwF0RTg5P/xAAaAQADAQEBAQAAAAAAAAAAAAAAAQIDBAUG/8QAJxEAAgICAgICAQQDAAAAAAAAAAECEQMSITETQQRRYRQicfCBkbH/2gAMAwEAAhEDEQA/APLMNUKuCu5W2mUajS3aFjqov4kzoSFAt3Q9iFOWiCpAsBSr3oVDuewy6nScue76G1r62Oug8ND8xOjwDBEF2y7pYsaV725VA9CqxFidj+M6YnNLozcZwsljkK3PaCMOobcg5Fc2YDL8LNvKvW1aJNNsy7Zqbg201F1abXERkpMroyJexVc9K9rhTl7dBjex7BU7ytQY2y0cQlRdT1OIAX2Ae63P+VgZVfRntxzyVjiKNTvp1RPNLsnrkJuOWxkFfh9hmRlZdrqfxB1Et4/DhR97h6lBzqpFzSfnYBth6MZlQb9SVhGPuLoUKRpA2MkpVypuJP1qVNGWx8RJ0T6ZTySj2uCiViS5UwZHd1ErOpG4kSi49lxyRl0xsIRYIoBH1KpO8jhC30LXmwEkWRxwMBs9X6D/AGppg8ImFr0HfqrqjIV1W5IBDEWIvb2lnjH2z1GBXCYZaf8AnqtnI9EWw+pnkIMXNCkK2afGuN18Y/WYms9VuWY6KPBVHZUegEzTAGKIyOhhEiaWGErtEy4sbFESKIFD4QEWBIkIsSADWjY4xsRQTpcB0lqU6FOjTIXJmuAB2rm4Jv6mc1NfotiaVLELUrqGQBjY7ZraX+sadOxSjsqZYxHF69SzH8LfSWMNXZxdxYxvGeKHE1WdNAdBpaw5ADlISxAAndCT+zyssI3SXv8AyRcQOsziZoVhcazPaZZX7N8HVDTGNHMZEZys7kiwvMeIvy3XXW/lmmzwSplBGbJfLtW6nMQbaiqGpVDtobbzLxFEpUy1VKEN2lZT2QddVOpFjfzlzg1ZkcIc65sy3Dqo0FypFQFDqnxc/Dlr0zNO4m3rTGYfdXyg2VsMubTUvSz4d+8G1A0tMuth2tmq4UVKetqtEgMVFtWeldCbeK+M12pdV2grJcnMRTq4Y925vVwzPSI56r9IIjP1joOsa2YMgp1HN7jSthGVgbhu8h85ouTF8HMYrErbq6L1eq0OSoR2WF+Q0PqAN5VA8Z0lXilGoGWsrIx2NSmtUr3RfrAFqX9bzM/dDPrRenVGuiuA1h4o1iJnKL9Fxml3wZjGAMlxGFembOjL6qRIpNNGlplzDYgnS+vKNxNS4sw19JNwbFJTa7pmuLekv4w06oIQgc9eXtynTFOUOzjnJQydcHPQMVt4k5DuCEQRYiggDCEAHXiiNj9oyRQbRA8axjbwsKJS0hYxbxphY0qEiiJFEAHiLCEBBCEIAMaMj2jQIihVWOJiE8o2AHW9BqVKqai1lzZQCvle95o8doUqeiaTjuE8QOHfONiLEeImhjuIiocwO83wzrs5Pk4tqpEOMrchM52i1al5CWmeSezNcOLRCkwVYyKpmZuWnS110uCRoQRcGxsRofUS3g8ZlPxAk/CykX7I1WoCDqL/ANR8IuMxlSp2aqoDe5PU0qb3taxKqCRrsZSH4fnofym7RzxkdRh6NlDuqUm3v1OJw+YBRqK2GzJYMx3UaqL2vaZ+O4ZWr1TVo2q3JINPEUqriwANyuVr+F1BtaXOHVEVCbonnfGYXMrBSe3TzUyNbWIGijcWlzGYhXV2qN11tSb4DFqNmuWAp1bWygkeBlVaFK0+Dnn4jiaX3dUtoMuSsgewF9LVBcbnaQ4zGJUUDqKaODfPTzAEeBUkj3E3az4Wubs1JiAfjxOHOmwAqZ15nS8rY/gAIBwoeodbjrKFQWFtVKG+/iInF+iVKN8qjKw/FKqaByR4N2h8jFxWOFRMppIGvfOosT6iQ4nB1Kduspul9sykX9LyC0naXTL0g3aH0WsQZbx+DK9q4sdRt+UpkWmm1M1aam+oFpcFaaMsstZKXoyCIGPqrbSRzBqmdUXaFEICEQwmtwDgj4p7LsNzMmei/ZXUXtKd7y4K3yZ5W0uC3Q+zZWHea8m/9MFtq7/T9J6lhAtpYIW0exCh+T546S9E3wnaBJWc0Untn2jOgoVPG2nrPF3jkuLCEnbRCRIzJyJC4mbNkxscI2OWAx8IQgIIkIQAa0beK0ZEUOhEhABYXiRbQAIkIogAARwEAIsAOk4pwWsSKq9dXDC5qNSe917NiQWBsF8eUxCuvqJ0LcQamR91SYECoC9BCxLdpjnyqxGbNzsNhoJj4hbnMBbW9hoBrewnY4HBGZpcBxmUGz5DY6jFvQbTYaqUPe0BHw/PVxnDv2lco6596l0/d+IYM2os6FKljY6emkxuCLkqXBYEaDLUpKbHQgdYCp7wm/W4eaoKmlVIvbM2DwVUqT2ic1Jg3Pe+nKSkaOXsxa/RcqSOsZdx97hcRT56XIDDUa7zOxvC2ogP1lJhe33dS7A2+JSARNZ+H9S2U46rRbQ5alHE0jbQ5tCfP5SLG8WxNFrLixWDAHMLOOehFRbgxaoW0vsxKuLqOoV3ZlGoDMSB6XkBmz++WPfo0H1vc0VBPutpSx9ZajZlprTFu6t7X8dZLj+SlP8ABTvNXhmJyo438pmZZo8DqBaovsdDv+UvHxIjNTgzPrnMSbWkIE6XjWBp01uL3PitvlOcyyMsNWXgyqUeBLQIhaEzo32Enc/ZtTOZmHiJxAne/ZtUAuOd7yoLlmWV8L+T1vC3yyw17SHCVBlk9SqLRAjzL7R7lDroDPLnnqH2jVB1ZHnPL3lSXCJxvljSZG0eYwzNo3TEirEiiKirHwihYlo6JsIkWEAI2jY8xskoIQhAYkW8LQtABIohAQAfEMWBEAO6o8OpOilzUQi69igjqdcw1NRSW7XhtaUsbwl0uCjjU2zIVJA8jtuNPOeophcEV7LbeXh7+cbxDB4UgHP9KhvfmM2g9p6m0bqmfPbTSu1/s8uweC7QuO8Mv8NX11UWB56rN792BgD1C8iAeF1drq3eptroD7X8Zufs2EG7beXj/wCCW0/ZLdkqNSRri089MumgIF/L3ilFerLx/Ik+/wDpyHEsHTppnbDU6liRbqcfRsLsN3bKPnfT1mM1XDk/8HYf5a9Tx8wZ6YcPh2BVnuDcZTUxtvHUHfeVavC8AveFNQdr1MQvhe1x5ydUaeV/1nntanhShC0aqPrY9YGXyBBAmUcKfCepfu3h7EoHpC4JDmtUsPAaixPlMXG8Pw9Nsoqq9uaWK+xlxxxkRL5Mo89nDfsp8I+hQIYEeM6p6NHkT8pH1dLxPyErwIn9Y2ujM4g1S2VlBBF76fpMWphyDPR61ChUohyTmVcu45eWf8pztajThLFuGL5Ono5bqD4RDQPhOkNGnGmlTkfpvybr5n4Oc6gzrOg7dW+vOVVwqttrH0GFM6aRL49exS+TfSPXcJixlEdicaAs8wXpG66Boj9JXbczLwOzZfJ46Y7pzVLnQ6Ti2pTocZixU3MpMizR4SIZmr4Mk0pCyTYqIsrMizKWI3hmM7LHIl5cKLHKokeM08pXI5CMyS7lEaQI/GT5WVMsQrLVhGMBE4FLIyoREtJWjTM3E1UyOLHWiRalbDbQjokVBsJFAigSVAN4qG5DQvOMcx7NGGFAmdhgeKNcrffTnz0vpr4fKaacRapQYE3yG63aubAWuFUAoNzqSN5xlKuQwIM3uBV3LNTsxVhr/wASVuRpmWhq1xcbGej5bR5D+Mk/5NzhmKwOQHE1ai1NbhVY/FpawttbnNjBYjDMP93qY9ha1qfW6gWFrDcDMo955zxJDScqSTlIGquhOgPdYBhvzEn4RUW5VurIv8YrtvpoKRB3C67yJzb9mkMKS6PS2KjQrxK5HOsVuB/qqDQXHzmVxZ6KIHxFLElBYDPXD2zDTs9aSJkU8PTc/wAGme8R1fCcXUzA25u3Imw8Lecp4jo5SpqajjFZddeqoUxccrNUJGoItJU2iniRaPF+H8qNQ/1H/qjG41ghth393P6zGWvgdlpYlz4GpTGv9IlmkqnucNqN5s9Yj17tpXkZDwR/tFxuP4TlhT7uYw9I8MNsIP7zK2MwFWqoRcElEg3zZwG9CSZg4/CNQfI9r76G4+cHlkhxwQZ02E4mtQvkTKCNFudJiYvEkEi8rcPq2JBO4tI65tcRvK3EIYFGbHnFmJ+1mUSYTn8zOvwo2sDxbq9xeJiMcHJba8xxC8PMyf0yLj4iRnEGVrwBkvKzRYUWRiI7r42lgKr2y0nN9rKdZpUejGKbXqiPUgSfPXspfHb6RmtWkRqTpMH0IxNQ2bKg8zedHg/s/oU+1XqM+ndByi/tIl8hfZrD4kvo82LxyVJ13SPo9hl1osUPhe6zn6nAqyjMozjxU3+kmPyEyp/Fkir1sTrIx0K6EEHzFo2a+Qw8VEnWRrPGQIi3GsaGkxLxDEk7FqI68LxsIWPUW8WNiiKx6jhFJiQMLFqF40mBjSYWOizmm9hfuxTqCqtmGq531AOzhWBAt4EaTAEsUGujDws3Llpz1+LlN8c+TlywtcGlx7JmvTqUnuLnqRXCKRpYdd2idL895TwFZlcFSQbaEVOr1Gq9r1VTy2l3ieI62lSdnLPY0yHxPWvYcxSyjqkuDbU3zTLpiyFswvqmUqTfMAL35cyP9JjnIMcaN7FdIVzENQapa38TG4qqLHXSzLobjQ+GuspDjxBzJh8Kh8RQDEb83LH4voJj3iSN2X40bbdKcVyq5db9inTTUbbLKdXjNdu9Xqn/AOxv1lCFobMNIkj1i25J9STGEwtC0XI+B9A9oestY6jZtNQZVp0y3dUn0E6GlwHF1AtPIBdSwvvYfhuJrHqmYZHUk0c1USx1jJLiswYq+6kqfIg2MinPLhnXDlKwEIkJJdCzo+jHAs/+8V9KKa6/Ef0lTo/w9ar5qhsi9pj+U7FlWtlWqrdUR93SQlSV/wDkqMO6vlp+Uicq4RrihfLMrinSxs2Wh2UGgE1eHPXdBVr1erQ8j3jLWH4RgQQVoISNbs9UrytfU33HLxmhiMa4FlpYWw0F2H0us5mkdcXJdmZj+ldDDjLTbMfEmZVPH47HG1Ck+U/GQVpgeOc6H2ufKadXieKvph1PnTNNvlY3+kv4KjXrDPUzL5OT+Eaigbb/AARUuiNFaZOKrPVc75GyovkAO0fUn2Eyk4OaRzYWrmHNHOvsw/P5y/xvhmJcWRjbwBInOrg61A3YuPQG3vEwXBcx9UD+NSH9Si39w0MqjAYasO7lPkZo0OKg6Gx+h+sMTQpOL2yk6XWynX6GTyui6T75MxOE4QaMWv43kVbo9QOqVSB4SLH8Eq3vTcN5E5T+h+kz69OtTHbVl9jb5jSWtvUjJ6LuBPU4Cg2qiUqvCrGwqKZTbEMfijetPjNVGf2YSlj9RNfD8FTdnEvU+G0V85ztPFEc5ZTGmRKM/s0hPGvRumhR/lEzOIYBe8nykP7bGnFxRjJPsc5wkqozjpEJkuI1N5DOlM5GEZaPMbGIsBpJhmANjtqO6G3BFwDzldTJ6FUI6uVDAEEq18rW3U2INj5Sk+SJK0aeGqFsPUp5msrCrl6+iiXta/VsM9VrKQAp0uPdKmAdi1KkGqhQvaRTkU94XJ7ts9VTfmPloVOJImZRWpJqyFcJg1JYBiARWqnNZgAe8dDqL3md+7sRXp1MUUZqYPWVKluzdmPa007xO215q+TJcFDEYY02KPYMNCAysNr7qSDGZZ09HoVWzFGZQ2QOttVZiGshbTLqtidbFl0N51HDOgmGOjOzGrQ6yixIW1RQrVDp3ltUTTfveF5PCHyzzJaZJAUXJ0AAJvNDh/AsRXIVEOtyC2g7Js3ynbYTjGAw966IAzLSxFMAA5XRmV6e/YJAG/mZDx37Q6bOFw9MhFqGrm7rPmQhlItp2mJ85bSXZnGbldIo4L7Oq9RKdXrFs6lyBuuU6jwJtOn4d0Q4dQH37BmN1vUYbHVTbYGefN0vxeQU0qFFDM4y6EZgQRfw1Okxq1V3N3YsdtSToNt5EpRXRcYTaex6dxjpPgMKBTwqK5Fj2RpmBtvOd4h0+qvlNNAhW+viNrf+eE53AcIrV/4dMkeJFh850eH6HpSXPi6wUfygxeV9Ir9PFu2cuA+Jqk/E7Emw5ma56JVQLkgepl+tx3DYfs4WkGP85ExcbxOvW1diB4XsJm7bs1VJUhrcF3HWpp5x9Do9UfVGU+8z0pZjZQSZvdH8L1ZFaodBcrr2RbQs3jroB4g+EKA6DgfBlooFrWZr5yvwjwL+PkJV6TccCA06T3Zu8Rv/ANpj8b6QF7pSJC31bmx8TMC5JidIrklXE1L3zt/cYftdTmx+ct8L4VUxBOQZUHeqNoo8vM+Ql08Foq2Vq7G2l1prb/nmbaXZqlJmXSx9RTcMfnNLDccqDd2/uMlbhGFH/uW//MfrFw/B8Ne7YokeApAH5lj+EluLNEpovU+K51sQzerGUuoZmuKuTyL/APealXiGDprlRGbluB9Zj4rHhhZKVNB43LN8zM6+jRv7ZcysO9UR/cGArqPL0OnymdTpjcsJZpUU5sINDT+jVw2JVtFMsVa2XeUqHVpsRKuP4iuwMnWy9qXJLi8BTq6lR62sfmJnVejV+4xHqAw/IxKfEhfnNXCcRvoAZX7o9Efsl2YdTo1UGzqfUMP1lWrwWsvIH0YfnaejYLAmoLmU+LYdKW5+sflkhPBB9HndTD1F7yMPY/iJDmnX9euwMHRW3APqAZSy/aM3g+mcgY2dS+Apn4F9hb8JWfhdP+X6mUsqIeCRzzRt5tVOFLyJH1lStwwjY3lrIiHjkioDH8owRymWZgJ1vRTpImHw9fDVwWp1UqUyFALWdCOzcgCxtz5mciYnrHGWpE4bV+Dqm6ZVF6pkAz00dHJ1FXPkvdbCw+7Xa8w8VxWtVVUeoxVM2QEk5c5u2XwvIkpra5a/pp87zQwPCqtb+FT0/nbsr8zqfa8NnVAoK7MvITv9Y+lQLEKoLMeSgkn2E6/DdFadMdZi6vZ9erS/hmOrH0sZcHHMNh/u8HSDnXMwApothe7M1i3vb5xVZVpGLw7ofXqa1LUl37WrW9Bt7zZTAYDBkZz1tQ7AfeG/+ldBOf4hx6vic1J2Y5yAtOkpCeB0ALuD4eflaUxSy6OwXICAqC73zC9+0Mp372ot3ZSj9kuT9G/j+mFQ5qdBVpi4Rbi7HlfTQTExWdw1Sq+xC9s5mN+ar7eUZSrOTTp0kKtqQQM1Q87hy1reahB6xgooqk1WLMW0SlrcnfPWuVHooY67iO0uhU32RbkrSQsRaxIubeJXYR9Skik9a+ZhrkQ3HoX2+UkNWrVLUqSZQRmNOmpUZRa7VLtc8tWJGt9I6lTpUspcdc5+AX6kWvu171uVwuVfMyLLSFwVCriCFpoVp37yroPFc3NvKWOOY1VUYeieyupIN8xtYAHmo1153J5xuFxdepfKbqoKNtTp0ab6XvcJTGhGwPLWZuHpCs5zOEUDMWIO1wAFXmdRpCw1G4LBtVYKoJubXA0vvqeWnOdAMHhcMt6x61xqEUkL6E7tKDcSWihTDrlB0Lm2dgNibbekydXPiT5xNFp/ZrcS6QPUGRAKaDQKgsAPIDaY+Yy1gsCaj5SQqg9prggen8x8p2lDD8PpplFEOT8VQZ2/1Em1vQW/OSO2zgSxgGM7x+E4BhoMp8bv+F7TKr9FVOtOvTtyBuIWKjmc5iZjL+O4PVo7qGH8yHOPpqPcTPtGIcHMeKx8ZFFhQWTftB8Y3rzIjGwpD2Zp4TGIveW83cJxeiNlAnIR4aS8aZccrR2OM6SEC1M2nN43iTudSZRLxLwUEgllbLFLEHxmjRxcxgZKrxONhGbRvLiY7rQZiCtJFxEjQ1WU1ywjGAmeMTHjExase6McRQY2E6TkLGFpoWtUYqviBc+Q8vWdFgf2VLFGS/ix1+u3tOXvEvEB6JSxaEd5T7qZaOJYqVTssdnyhivoDp9J5jHJVI2Yj0JEqxUdpjOj7V9amIZmve7qWHlpfzP6SGr0UqVCWaupNjspF/AbkKPQe05qnxKqu1WoP62lul0hxC/4xPqFP4iGwtTaq9G8TYBOqUbEK7XI8yy3PoTbyErf7KVwGZ6ee5sEptSDE73LMLKvpcm+0hpdLsSOaH1QflaXKXTiqO9Spn0LD9YbMaiim/CMX3OoamhGUikgNxb48pzVP6id5A3AXQBq9OqA1yqJTJYjXV2AYUh7MfLnN+j08/mofJ/1EvUuntH4qdQf2n85NlUcZWqO90IWhT36sIyKbWtcWLVG0GrXt5RKWFVLNiCQdGFFdKji2hYkWpKdNSCTyHOegUum+EbdnHrTP5Sz/tBw+r33pG/89PX5kRWOjz9sWzrfIqUlbMERctNGOx11ZrfESWtztI2woVWqVmKhu1TpiwqVCTozXBCpucxFzbS89JojhrEMowpINwbU9+UdiejuBxDM7KpZjmLLVa5J56NFYUePNfmZcSk7DRGK/wAwpnUeRtaemN0CwpFl6wA2JAqEg29ZuU8AtNBTVAEUZQABYAcobBqeOpisgy5MoGliiHbxuLk+skGPHID2un/KZ6jiuEUanepr8rTJr9FKB2W3yhsOjiF4l5ke4I/C/wBYypxI8iPlb851dTodS5H6SrU6HLyb8YWhUzmTxRjKtasX1bWdRU6JAbNKlXoww2aPgDnCI282qnAHHOVn4M4jEZ14kuNwyoOUibBOPhMBEF4XjqlIruJHGAt4kIQAW8eDI4QAfmi5pHFBioCXPDPI7wvCh2FosIRiEhlhCIAtArCEAEywywhABDC8SEBi5oqmEIAKWgXhCACZ/KPWpbbT00hCAFilxGqvdq1B6O36y3S6Q4pe7iKn91/xhCKgssp0uxg/xifVVMsJ02xQ3KH1SEIUFk6dOq3xU0PzElXpyfioj2aLCKh2yROmCN/hN8xJR0gpt8Dj+39YQhQWPGNR9g3yH6xjWO0SEAIalKVqiRIRiMbjXwj1mVCEaAIsIQEEIQgAQhCABeOIhCAz/9k=" alt="About" class="img-fluid rounded shadow-lg float-right">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold mb-4"> ADVANGE WEBSITE</h2>
+                                   <p class="lead text-muted">موقع Portfolio احترافي يحتوي على جميع المميزات الحديثة</p>
+                </div>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card hover-lift">
+                        <div class="feature-icon bg-primary">
+                            <i class="fas fa-mobile-alt fa-2x"></i>
+                        </div>
+                        <h4>RESPONSIVE 100%</h4>
+                        <p>يعمل بشكل مثالي على جميع الأجهزة من الهواتف إلى الشاشات الكبيرة</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card hover-lift">
+                        <div class="feature-icon bg-success">
+                            <i class="fas fa-bolt fa-2x"></i>
+                        </div>
+                        <h4>سريع التحميل</h4>
+                        <p>محسن للسرعة مع استخدام أحدث تقنيات الـ Performance</p>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6">
+                    <div class="feature-card hover-lift">
+                        <div class="feature-icon bg-warning">
+                            <i class="fas fa-palette fa-2x"></i>
+                        </div>
+                        <h4>تصميم عصري</h4>
+                        <p>تصميم احترافي يتبع أحدث اتجاهات الـ UI/UX لعام 2024</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Timeline Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center text-center mb-5">
+                <div class="col-lg-8">
+                    <h2 class="display-5 fw-bold mb-4">مراحل التطوير</h2>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-icon bg-primary">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>1. التخطيط</h4>
+                        <p>تحليل المتطلبات وتصميم الهيكل العام للموقع</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon bg-success">
+                        <i class="fas fa-paint-brush"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>2. التصميم</h4>
+                        <p>تصميم الواجهات باستخدام Figma وتطبيق التصميم</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon bg-warning">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>3. التطوير</h4>
+                        <p>برمجة الموقع باستخدام HTML, CSS, JS, Bootstrap</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-icon bg-info">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <div class="timeline-content">
+                        <h4>4. النشر</h4>
+                        <p>رفع الموقع على السيرفر وإجراء الاختبارات النهائية</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-5 bg-gradient-primary text-white">
+        <div class="container text-center">
+            <h2 class="display-5 fw-bold mb-4">هل تريد موقع Portfolio مثل هذا؟</h2>
+            <p class="lead mb-4">تواصل معي الآن لبدء مشروعك</p>
+            <a href="contact.html" class="btn btn-light btn-lg px-5">
+                <i class="fas fa-arrow-left me-2"></i>ابدأ الآن
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer نفس الرئيسية -->
+    <footer class="bg-dark text-white py-5">
+        <!-- نفس footer الرئيسية -->
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="style.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تواصل معنا - Ahmed Portfolio</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html"><i class="fas fa-code me-2"></i>hager Portfolio</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">website </a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">communicate</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Contact Hero -->
+    <section class="contact-hero py-5 bg-gradient-danger">
+        <div class="container">
+            <div class="row align-items-center min-vh-70">
+                <div class="col-lg-6">
+                    <h1 class="display-4 fw-bold mb-4 text-white">تواصل معي</h1>
+                    <p class="lead text-white mb-0">متوفر 24/7 لمساعدتك في مشروعك</p>
+                </div>
+                <div class="col-lg-6">
+                    <div class="contact-visual">
+                        <i class="fas fa-comments fa-10x text-white opacity-20"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="contact-form-container shadow-lg p-5 rounded-4">
+                        <div class="row">
+                            <div class="col-lg-6 mb-4">
+                                <h3><i class="fas fa-paper-plane text-primary me-2"></i>أرسل رسالتك</h3>
+                                <form id="contactForm">
+                                    <div class="mb-3">
+                                        <input type="text" class="form-control form-control-lg" placeholder="الاسم الكامل" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="email" class="form-control form-control-lg" placeholder="البريد الإلكتروني" required>
+                                    </div>
+                                    <div class="mb-3">
+                                        <input type="tel" class="form-control form-control-lg" placeholder="رقم الهاتف">
+                                    </div>
+                                    <div class="mb-3">
+                                        <select class="form-select form-control-lg" required>
+                                            <option value="">نوع الخدمة</option>
+                                            <option value="web">تطوير ويب</option>
+                                            <option value="mobile">تطبيقات موبايل</option>
+                                            <option value="design">تصميم UI/UX</option>
+                                            <option value="other">أخرى</option>
+                                        </select>
+                                    </div>
+                                    <div class="mb-4">
+                                        <textarea class="form-control form-control-lg" rows="6" placeholder="تفاصيل المشروع..." required></textarea>
+                                    </div>
+                                    <button type="submit" class="btn btn-primary btn-lg px-5">
+                                        <i class="fas fa-paper-plane me-2"></i>إرسال الرسالة
+                                    </button>
+                                </form>
+                            </div>
+                            <div class="col-lg-6">
+                                <h3><i class="fas fa-info-circle text-success me-2"></i>معلومات التواصل</h3>
+                                <div class="contact-card mb-4 p-4 bg-light rounded-3">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="contact-icon bg-primary text-white rounded-circle d-flex align-items-center justify-content-center me-3">
+                                            <i class="fas fa-envelope fa-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-1">البريد الإلكتروني</h6>
+                                            <a href="mailto:hager@example.com" class="text-decoration-none">hager@example.com</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="contact-card mb-4 p-4 bg-light rounded-3">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="contact-icon bg-success text-white rounded-circle d-flex align-items-center justify-content-center me-3">
+                                            <i class="fas fa-phone fa-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-1">phone</h6>
+                                            <a href="tel:+966500123456" class="text-decoration-none">+966 500 123 456</a>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="contact-card mb-4 p-4 bg-light rounded-3">
+                                    <div class="d-flex align-items-center mb-3">
+                                        <div class="contact-icon bg-warning text-white rounded-circle d-flex align-items-center justify-content-center me-3">
+                                            <i class="fas fa-clock fa-lg"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-1"> work hours</h6>
+                                            <p>الاحد - الخميس: 9:00 ص- 10:00 م</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="social-contact">
+                                    <h6>follow :</h6>
+                                    <div class="social-links mt-3">
+                                        <a href="#" class="btn btn-outline-primary me-2 mb-2"><i class="fab fa-whatsapp"></i></a>
+                                        <a href="#" class="btn btn-outline-success me-2 mb-2"><i class="fab fa-telegram"></i></a>
+                                        <a href="#" class="btn btn-outline-info me-2 mb-2"><i class="fab fa-linkedin"></i></a>
+                                        <a href="#" class="btn btn-outline-dark mb-2"><i class="fab fa-github"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="map-container rounded-4 overflow-hidden shadow-lg">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3629.5!2d46.67529!3d24.71355!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e2f05b!2sRiyadh%2C%20Saudi%20Arabia!5e0!3m2!1sen!2sus!4v1699999999999" 
+                                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <!-- نفس footer الرئيسية -->
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="style.js"></script>
+</body>
+</html>
